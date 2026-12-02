@@ -32,7 +32,7 @@
             "moose": {
                 "description": "Terminalbasert teksteditor skrive i Go, inspirert av Emacs, Vim og VS Code"
             },
-            "plunk": {
+            "Mammoth": {
                 "description": "Kompilert objektorientert programmeringsspråk som brukar LLVM"
             },
             "glare": {

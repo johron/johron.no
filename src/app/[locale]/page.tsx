@@ -10,17 +10,17 @@ export default function WorkPage() {
 
 	const inProgress = [
 		{
-			title: "Plunk",
-			image: "/projects/plunk.png",
-			description: t("projects.plunk.description"),
+			title: "Mammoth",
+			image: "/projects/mammoth.png",
+			description: t("projects.mammoth.description"),
 			links: [
 				{
-					href: "https://github.com/plunk-lang/plunk",
+					href: "https://github.com/mammoth-lang/mammoth",
 					icon: IconBrandGithub,
 					openInNewTab: true,
 				},
 				{
-					href: "/arbeid/plunk",
+					href: "/arbeid/mammoth",
 					icon: IconAlbum,
 					openInNewTab: false,
 				},
